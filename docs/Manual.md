@@ -2,6 +2,8 @@
 mpv.net manual
 ==============
 
+Other Languages: [简体中文](Manual_chs.md)
+
 Table of contents
 -----------------
 
